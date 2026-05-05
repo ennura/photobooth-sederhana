@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio Strip</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="flash" class="flash"></div>
+
+<main class="container">
+
+  <h1>Enfal Studio</h1>
+
+  <section>
+    <video id="video" autoplay playsinline></video>
+    <div id="countdown"></div>
+
+    <div class="frame-selector">
+      <select id="frame-style">
+        <option value="white">White Classic</option>
+        <option value="black">Black Premium</option>
+        <option value="pink">Pink Aesthetic</option>
+        <option value="korean">Korean Minimal</option>
+      </select>
+    </div>
+
+    <button id="start-btn">Start</button>
+  </section>
+
+  <section>
+    <canvas id="canvas"></canvas>
+    <button id="download-btn">Download</button>
+    <button id="retake-btn">Retake</button>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
